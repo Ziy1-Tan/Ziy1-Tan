@@ -2,9 +2,9 @@
 
 Hey, I'm ziyitan. I work on cloud infra.
 
-Right now at @Tencent I'm building a compute service like [OpenStack/Nova](https://github.com/openstack/nova): orchestration, scheduling, and the VM lifecycle at scale.
+At @Tencent I'm building a compute service similar to [OpenStack Nova](https://github.com/openstack/nova): scheduling, orchestration and VM lifecycle management.
 
-Before that I was on the Kunpeng virtualization team at @Huawei, working on storage offload to DPUs: NFS out to remote storage clusters, and virtiofsd presenting the filesystem to the guest, roughly where [NVIDIA® BlueField® DOCA SNAP Virtio-fs](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/doca/containers/doca_vfs?version=1.5.0-doca3.2.0) and [IBM/DPFS](https://github.com/IBM/DPFS) sit.
+Before that I was on the Kunpeng virtualization team at @Huawei, offloading storage to DPUs. The DPU mounted remote storage clusters over NFS and exposed the filesystem to the guest through virtiofsd, same idea as [NVIDIA BlueField DOCA SNAP virtio-fs](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/doca/containers/doca_vfs?version=1.5.0-doca3.2.0) and [IBM DPFS](https://github.com/IBM/DPFS).
 
 Ask me about storage, high-performance networking, or agent infra.
 
@@ -13,7 +13,7 @@ The avatar is Anya, from SPY×FAMILY.
 ## Working on
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu%20(WSL)-dd4814?style=flat-square&logo=ubuntu&logoColor=ffffff)
-![MacOS](https://img.shields.io/badge/MacOS-000000?style=flat-square&logo=apple&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
