@@ -17,9 +17,9 @@ The avatar is Anya, from SPY×FAMILY.
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Ziy1-Tan/Ziy1-Tan/output/github-snake-dark.svg" />
+    srcset="https://raw.githubusercontent.com/ziyics/ziyics/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Ziy1-Tan/Ziy1-Tan/output/github-snake.svg" />
+    srcset="https://raw.githubusercontent.com/ziyics/ziyics/output/github-snake.svg" />
   <img alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/Ziy1-Tan/Ziy1-Tan/output/github-snake.svg" />
+    src="https://raw.githubusercontent.com/ziyics/ziyics/output/github-snake.svg" />
 </picture>
