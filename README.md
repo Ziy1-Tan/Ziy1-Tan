@@ -4,7 +4,7 @@ Hey, I'm ziyitan. I work on cloud infra.
 
 At @Tencent I'm building a compute service similar to [OpenStack Nova](https://github.com/openstack/nova): scheduling, orchestration and VM lifecycle management.
 
-Before that I was on the Kunpeng virtualization team at @Huawei, offloading storage to DPUs. The DPU mounted remote storage clusters over NFS and exposed the filesystem to the guest through virtiofsd, same idea as [NVIDIA BlueField DOCA SNAP virtio-fs](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/doca/containers/doca_vfs?version=1.5.0-doca3.2.0) and [IBM DPFS](https://github.com/IBM/DPFS).
+Before that I was on the Kunpeng virtualization team at @Huawei, offloading storage to DPUs. The DPU mounted remote storage clusters over NFS and exposed the filesystem to the guest through virtiofsd, same idea as [NVIDIA BlueField DOCA SNAP virtio-fs](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/doca/containers/doca_vfs?version=1.5.0-doca3.2.0) and [IBM DPFS](https://doi.org/10.1145/3579370.3594769).
 
 Ask me about storage, high-performance networking, or agent infra.
 
